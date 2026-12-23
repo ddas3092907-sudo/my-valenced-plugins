@@ -1,0 +1,24 @@
+{
+	"format": 1,
+	"id": "app.valenced.revenge-theme-bridge",
+	"name": "Revenge Theme Bridge",
+	"description": "Universal converter that makes any Revenge / Vendetta / Bunny spec:2 theme and spec:1 font pack look bright, crisp, and faithful inside Valenced.",
+	"author": "A25 <1387455182526484582>",
+	"icon": "PaintPaletteIcon",
+	"version": "1.0.0",
+	"dependencies": {
+		"valenced.api": {
+			"version": ">=1 <2"
+		},
+		"discord": {
+			"version": ">=352.2"
+		},
+		"valenced.api.themes": {
+			"version": ">=1 <2"
+		},
+		"valenced.settings.themes": {}
+	},
+	"dist": {
+		"script": "index.js"
+	}
+}
